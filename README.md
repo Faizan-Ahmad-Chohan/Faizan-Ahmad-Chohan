@@ -7,7 +7,7 @@
 Building real software — AI systems that detect fire, smoke and intrusions.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-faizanahmad--chohan.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://faizanahmad-chohan.vercel.app/)
-[![Instagram](https://img.shields.io/badge/Instagram-@the__real__faizan__ahmad-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the_real_faizan_ahmad/)
+[![Instagram](https://img.shields.io/badge/Instagram-@faizan__.chohan-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/faizan_.chohan/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923288864428)
 [![Email](https://img.shields.io/badge/Email-ashfaqfaizan18@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashfaqfaizan18@gmail.com)
 
